@@ -1,7 +1,6 @@
 # Superstore Sales Performance Dashboard
 
 [![Microsoft Excel](https://img.shields.io/badge/Spreadsheet-Microsoft%20Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 ### Overview:
 
