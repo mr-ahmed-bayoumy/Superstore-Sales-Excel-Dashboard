@@ -1,5 +1,8 @@
 # Superstore Sales Performance Dashboard
 
+[![Microsoft Excel](https://img.shields.io/badge/Spreadsheet-Microsoft%20Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
 ### Overview:
 
 This project analyzes retail sales transaction data from the Superstore dataset using Microsoft Excel to uncover revenue trends, profitability drivers, seasonal dynamics, customer segments, and regional market distribution. The dashboard provides an interactive executive overview to support data-driven commercial strategies and margin optimization.
