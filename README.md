@@ -75,3 +75,8 @@ This project analyzes retail sales transaction data from the Superstore dataset 
 - Which customer segment (Consumer, Corporate, Home Office) yields the highest transactional value?
 - What is the overall impact of product discounts on net operating profit and loss?
 - What is the average order turnaround time from placement to shipping?
+
+---
+## Author
+* **Ahmed Bayoumy** — Data Analyst | Power BI Developer
+* [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
